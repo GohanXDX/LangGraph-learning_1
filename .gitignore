@@ -1,0 +1,21 @@
+# Virtual environments
+myenv/
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter-generated files
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+Desktop.ini
